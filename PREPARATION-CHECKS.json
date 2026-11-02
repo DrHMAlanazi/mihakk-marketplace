@@ -1,0 +1,11 @@
+{
+  "source_sha256": "f0c83cba72d3017b96c640a01f1b139920a4fecd4aa7b9263bdd9255886184c9",
+  "version": "0.13.1",
+  "skill_count": 2451,
+  "original_file_count": 2533,
+  "all_original_bytes_preserved": true,
+  "json_yaml_python_syntax": "passed",
+  "sqlite_quick_check": "passed",
+  "cloud_security_scan": "not run; no configured repository/environment",
+  "runtime_installation": "not tested on user device"
+}

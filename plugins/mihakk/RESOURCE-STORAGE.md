@@ -1,0 +1,3 @@
+# Bundled original resources
+
+All logical library files are mapped inside resources/library.sqlite3. files preserves every original relative filename and its original/distribution SHA-256. blobs stores bounded LZMA resource blocks. Package aliases point only to files in this same plugin; inline aliases recover the exact original bytes at the end of generated SKILL.md files. skills maps every generated skill to its original file. Run the bundled prepare_library.py to verify and materialize them. This is offline packaging, not an external database or API. Full original skill texts are inline for inspection and skill safety scans. No source skill or supporting file was dropped. Original licenses and notices remain in the resource library.

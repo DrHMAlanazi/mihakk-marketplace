@@ -1,0 +1,40 @@
+{
+  "author": {
+    "name": "Dr.Hamed Alanazi"
+  },
+  "description": "مساعد قانوني سعودي يراجع الدعاوى والمذكرات ويقيّمها بموضوعية ووضوح.",
+  "interface": {
+    "capabilities": [
+      "skills"
+    ],
+    "category": "Productivity",
+    "composerIcon": "./assets/gpt-icon.png",
+    "defaultPrompt": [
+      "حلّل موقفي القانوني أمام ديوان المظالم، وحدد أقوى إجراء يمكن اتخاذه.",
+      "راجع قرارًا إداريًا صدر بحقي، وافحص عيوب الاختصاص والشكل والسبب والمحل والغاية.",
+      "احسب لي مواعيد التظلم ورفع الدعوى بناءً على تاريخ القرار وتاريخ العلم به."
+    ],
+    "developerName": "Dr.Hamed Alanazi",
+    "displayName": "مِحك | القضاء الإداري السعودي",
+    "logo": "./assets/gpt-icon.png",
+    "longDescription": "مِحك حزمة بحث ومراجعة متخصصة أساسًا في القضاء الإداري السعودي أمام ديوان المظالم، مع مكتبة موسعة من المهارات الأصلية في التحليل القانوني والمالي والطبي وتنظيم المستندات. تحفظ نصوص المصادر دون اختصار وتوثق التراخيص وأصل كل مهارة في سجل التغطية. تضم 41 ملف حكم مع أصول PDF ونصوص OCR وصفحاتها وبصماتها، و20 مرجعًا عامًا، وبحثًا اختياريًا في الملفات المرفقة. مهارات الأنظمة الأجنبية ليست قانونًا سعوديًا، ومخرجاتها تحتاج التحقق والمراجعة قبل الاعتماد. لا تتضمن النسخة اتصال API أو مفاتيح أو إيداعًا تلقائيًا، ولا تحتاج الوصول إلى جهاز الناشر. قراءة الملفات وتنفيذ البحث يعتمدان على قدرات المنصة المضيفة. الإصدار الأول مجاني.",
+    "shortDescription": "بحث ومراجعة أمام ديوان المظالم",
+    "websiteURL": "https://www.drhmalanazi.com/mihakk/",
+    "supportURL": "https://www.drhmalanazi.com/mihakk/support",
+    "privacyPolicyURL": "https://www.drhmalanazi.com/mihakk/privacy",
+    "termsOfServiceURL": "https://www.drhmalanazi.com/mihakk/terms"
+  },
+  "name": "gpt-38340721bd56f2a56983a00b7955daa2",
+  "skills": "./skills/",
+  "version": "0.13.1",
+  "extensions": {
+    "com.openai": {
+      "publication": {
+        "release_notes": "Complete original source-skill collection with optimized PDF images and deduplicated bundled resources. No skills or source pages removed. Fixes skill metadata, Arabic retrieval and read-only connection cleanup. Initial free noncommercial release.",
+        "countries": [
+          "SA"
+        ]
+      }
+    }
+  }
+}

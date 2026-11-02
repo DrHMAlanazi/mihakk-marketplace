@@ -1,0 +1,20 @@
+{
+  "name": "mihakk-marketplace",
+  "interface": {
+    "displayName": "Mihakk | محك"
+  },
+  "plugins": [
+    {
+      "name": "gpt-38340721bd56f2a56983a00b7955daa2",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mihakk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
