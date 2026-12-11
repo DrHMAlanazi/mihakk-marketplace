@@ -1,7 +1,23 @@
-# Mihakk marketplace
+# مِحك | القضاء الإداري السعودي
 
-Private distribution of Mihakk 0.13.1. Original plugin identity, all skills and resources are preserved byte-for-byte.
+الإصدار 0.14.0: اختيار النظام والمادة بحسب الحالة قبل صياغة الصحيفة، وفحص شروط الانطباق والنطاق الزمني والاستشهادات. يحتفظ بجميع مداخل المهارات الـ2451 والموارد السابقة. لا يحتاج مفتاح API. اختيار النموذج من التطبيق المضيف؛ هذه الحزمة لا تغيّره تلقائيًا.
 
-Add this repository as a plugin marketplace. Git ref: main. Leave Sparse paths empty. Then select Mihakk and Install.
+## التركيب
 
-The source package remains in plugins/mihakk. No public directory submission is performed.
+أضف هذا المستودع كسوق إضافات، باستخدام الفرع main، واترك Sparse paths فارغًا، ثم اختر مِحك وثبّته.
+
+```powershell
+codex plugin marketplace add https://github.com/DrHMAlanazi/mihakk-marketplace.git --json
+codex plugin add gpt-38340721bd56f2a56983a00b7955daa2@mihakk-marketplace --json
+```
+
+## تحديث تثبيت سابق
+
+```powershell
+codex plugin marketplace upgrade mihakk-marketplace --json
+codex plugin add gpt-38340721bd56f2a56983a00b7955daa2@mihakk-marketplace --json
+```
+
+ابدأ محادثة جديدة بعد التحديث. اطلب: «كيّف الحالة وحدد النظام والمادة المنطبقة ووجه التطبيق والمستند المؤيد، ثم صغ صحيفة مع بيان النواقص».
+
+اجتازت حزمة الإصدار 130 فحصًا تقنيًا للاسترجاع وسلامة الاستشهادات. هذه ليست شهادة بصحة كل اختيار قانوني؛ يلزم التحقق من النصوص والمراجعة المهنية قبل الإيداع. هذه قناة توزيع مستقلة ولا تعني اعتمادًا في دليل OpenAI العام. تراخيص المصادر وإشعاراتها محفوظة؛ الاستخدام يخضع لها.

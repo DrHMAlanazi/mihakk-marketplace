@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "gpt-38340721bd56f2a56983a00b7955daa2",
-  "version": "0.13.1",
+  "version": "0.14.0",
   "description": "مساعد قانوني سعودي يراجع الدعاوى والمذكرات ويقيّمها بموضوعية ووضوح.",
   "author": {
     "name": "Dr.Hamed Alanazi"
@@ -15,7 +15,7 @@
         "category": "Productivity",
         "composerIcon": "./assets/gpt-icon.png",
         "defaultPrompt": [
-          "حلّل موقفي القانوني أمام ديوان المظالم، وحدد أقوى إجراء يمكن اتخاذه.",
+          "كيّف الحالة المعروضة وحدد النظام والمادة والفقرة المنطبقة، مع دليل كل شرط وبيان ما لم يتحقق.",
           "راجع قرارًا إداريًا صدر بحقي، وافحص عيوب الاختصاص والشكل والسبب والمحل والغاية.",
           "احسب لي مواعيد التظلم ورفع الدعوى بناءً على تاريخ القرار وتاريخ العلم به."
         ],
@@ -36,7 +36,7 @@
         ]
       },
       "publication": {
-        "release_notes": "Complete original source-skill collection with optimized PDF images and deduplicated bundled resources. No skills or source pages removed. Fixes skill metadata, Arabic retrieval and read-only connection cleanup. Initial free noncommercial release.",
+        "release_notes": "Adds fact-specific applicable-law selection and pleading review. Preserves all prior skills and resources. Host model selection is unchanged; legal accuracy and marketplace acceptance are not guaranteed.",
         "countries": [
           "SA"
         ]

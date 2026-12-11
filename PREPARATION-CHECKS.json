@@ -1,11 +1,18 @@
 {
-  "source_sha256": "f0c83cba72d3017b96c640a01f1b139920a4fecd4aa7b9263bdd9255886184c9",
-  "version": "0.13.1",
-  "skill_count": 2451,
-  "original_file_count": 2533,
-  "all_original_bytes_preserved": true,
-  "json_yaml_python_syntax": "passed",
-  "sqlite_quick_check": "passed",
-  "cloud_security_scan": "not run; no configured repository/environment",
-  "runtime_installation": "not tested on user device"
+  "version": "0.14.0",
+  "archive": "mihakk-0.14.0.zip",
+  "sha256": "ee702b5567b5ef792bfc78ed3d22713bfdee35db77705f8e5c0cf320213cf689",
+  "compressed_bytes": 96241172,
+  "archive_entries": 2534,
+  "skill_entries": 2451,
+  "full_original_skill_texts_verified": 2426,
+  "logical_supporting_files_verified": 6130,
+  "original_precedent_pdfs_verified": 41,
+  "missing_resources": [],
+  "private_publisher_paths_or_email": [],
+  "archive_limits": "Passed",
+  "metadata": "Passed",
+  "source_content_coverage": "Passed",
+  "portal_ingestion": "Not run for this local candidate; current portal state not checked",
+  "exhaustive_semantic_skill_execution": "Not claimed"
 }
