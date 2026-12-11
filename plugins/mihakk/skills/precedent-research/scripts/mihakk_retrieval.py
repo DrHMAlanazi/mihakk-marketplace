@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import re
+import json
 from contextlib import contextmanager
 import sqlite3
 import unicodedata
@@ -67,6 +68,17 @@ def _exact_excerpt(text: str, tokens: list[str], radius: int = 2) -> str:
 class PrecedentIndex:
     def __init__(self, database_path: str | Path):
         self.database_path = Path(database_path)
+
+    def _reading_notes(self, file_id: str, sha256: str) -> list[dict]:
+        path = self.database_path.parent / 'source-reading-notes.json'
+        if not path.exists():
+            return []
+        data = json.loads(path.read_text(encoding='utf-8'))
+        item = data.get('documents', {}).get(file_id)
+        # An editorial note only applies to the exact original that was inspected.
+        if not item or item.get('sha256') != sha256:
+            return []
+        return item.get('notes', [])
 
     @contextmanager
     def _connect(self):
@@ -139,6 +151,8 @@ class PrecedentIndex:
         ranked.sort(key=lambda item: (-item["retrieval_score"], item["bm25_rank"], item["file_id"]))
         results=ranked[: max(1, min(int(top_k), 20))]
         for item in results:
+            item['reading_notes'] = self._reading_notes(item['file_id'], item['sha256'])
+            item['full_document_command'] = ['--document', item['file_id']]
             resolved=_packaged_pdf(item["source_path"])
             if resolved:item["materialized_source_path"]=resolved
         return results
@@ -157,7 +171,30 @@ class PrecedentIndex:
         if row is None:
             return None
         result=dict(row)
+        result['reading_notes'] = self._reading_notes(result['file_id'], result['sha256'])
         resolved=_packaged_pdf(result["source_path"])
         if resolved:result["materialized_source_path"]=resolved
+        return result
+
+    def get_document(self, file_id: str) -> dict | None:
+        """Return every page in file order, without collapsing appellate stages."""
+        with self._connect() as conn:
+            doc = conn.execute(
+                'SELECT file_id,title,source_path,relative_path,sha256,extraction_method FROM documents WHERE file_id=?',
+                (file_id,),
+            ).fetchone()
+            if doc is None:
+                return None
+            pages = conn.execute(
+                'SELECT page_id,page_number,text,arabic_ratio FROM pages WHERE file_id=? ORDER BY page_number',
+                (file_id,),
+            ).fetchall()
+        result = dict(doc)
+        result['pages'] = [dict(page) for page in pages]
+        result['page_count'] = len(pages)
+        result['reading_notes'] = self._reading_notes(file_id, result['sha256'])
+        resolved = _packaged_pdf(result['source_path'])
+        if resolved:
+            result['materialized_source_path'] = resolved
         return result
 

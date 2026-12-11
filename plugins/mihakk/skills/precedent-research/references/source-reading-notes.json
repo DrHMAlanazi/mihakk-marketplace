@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-11",
+  "scope": "Editorial source discrepancy, not an amendment to the original or a legal ruling",
+  "documents": {
+    "FIL_068745": {
+      "sha256": "c4f5126099c0692ab6a154f99addb9d147ab33fb1974738968900ff95a46e33e",
+      "notes": [
+        {
+          "kind": "conflicting_printed_decree_number",
+          "pdf_pages": [
+            1,
+            6
+          ],
+          "printed_pages": [
+            "101",
+            "106"
+          ],
+          "observed": "ورد رقم المرسوم م/65 في صفحة PDF 1، وم/25 في صفحة PDF 6، مع التاريخ 16/11/1392هـ في الموضعين. الاختلاف ظاهر في الصورتين الأصليتين أيضاً.",
+          "required_action": "لا تنسب أحد الرقمين إلى النظام على أنه محسوم من هذا المرجع وحده. اذكر التعارض أو تحقق من نشر أداة الإصدار الرسمية. لا تغير الأصل ولا الاقتباس صامتاً.",
+          "verification": "Visual inspection of original PDF pages 1 and 6; original SHA-256 matched catalog"
+        }
+      ]
+    }
+  }
+}

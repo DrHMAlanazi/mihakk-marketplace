@@ -1,9 +1,9 @@
 {
-  "version": "0.14.0",
-  "archive": "mihakk-0.14.0.zip",
-  "sha256": "ee702b5567b5ef792bfc78ed3d22713bfdee35db77705f8e5c0cf320213cf689",
-  "compressed_bytes": 96241172,
-  "archive_entries": 2534,
+  "version": "0.15.0",
+  "archive": "mihakk-0.15.0.zip",
+  "sha256": "afa61f431dbf49073c9ed9611651cdaeaf50742a5788bb14a4a87ad72abf0bf5",
+  "compressed_bytes": 96257756,
+  "archive_entries": 2538,
   "skill_entries": 2451,
   "full_original_skill_texts_verified": 2426,
   "logical_supporting_files_verified": 6130,
@@ -13,6 +13,15 @@
   "archive_limits": "Passed",
   "metadata": "Passed",
   "source_content_coverage": "Passed",
-  "portal_ingestion": "Not run for this local candidate; current portal state not checked",
-  "exhaustive_semantic_skill_execution": "Not claimed"
+  "portal_ingestion": "Not run; identity gate remains",
+  "exhaustive_semantic_skill_execution": "Not claimed",
+  "retrieval_checks_passed": 130,
+  "whole_document_checks_passed": 91,
+  "legal_evaluation": {
+    "actual_archive_cases": 6,
+    "synthetic_controls": 3,
+    "legal_criteria_passed": 34,
+    "reader_output_checks_passed": 2,
+    "method": "Source-grounded assistant assessment of host-model outputs supplied with complete case text and selected original-page images. Search CLI separately tested. Not independent professional certification or all-skill semantic validation."
+  }
 }
